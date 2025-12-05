@@ -1,0 +1,9 @@
+{
+  "name": "LostFoundAI",
+  "description": "A smart Lost & Found portal featuring AI-powered matching, real-time chat simulation, and comprehensive dashboards for users and admins.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
